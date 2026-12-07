@@ -3,62 +3,71 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CircuitCraft | DIY Electronics Kits</title>
+  <title>John Ali | Computer Science &amp; Engineering Portfolio</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <header class="navbar">
-    <div class="logo">CircuitCraft</div>
+    <span class="brand">John Ali</span>
     <nav>
-      <ul class="nav-links">
-        <li><a href="#hero">Home</a></li>
-        <li><a href="#features">Features</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
     </nav>
   </header>
 
-  <section id="hero" class="hero">
-    <div class="hero-content">
-      <h1>Build Real Hardware From Scratch</h1>
-      <p>Beginner-friendly sensor, microcontroller, and breadboard kits shipped across India with step-by-step schematics.</p>
-      <a href="#features" class="btn-primary">Explore Kits</a>
-    </div>
+  <section class="hero">
+    <div class="avatar">JA</div>
+    <h1>John Ali</h1>
+    <p class="role">Computer Science &amp; Engineering Undergraduate | Web &amp; Embedded Systems Builder</p>
   </section>
 
-  <section id="features" class="section">
-    <h2>Why CircuitCraft?</h2>
-    <div class="grid-3">
-      <div class="card">
-        <h3>Tested Components</h3>
-        <p>Every ultrasonic sensor, transistor, and jumper wire is pre-tested before packing.</p>
-      </div>
-      <div class="card">
-        <h3>Clear Schematics</h3>
-        <p>Pin-by-pin wiring diagrams so you spend time building instead of debugging loose connections.</p>
-      </div>
-      <div class="card">
-        <h3>Student Pricing</h3>
-        <p>Affordable starter bundles starting at ₹399 designed for college lab prototypes and hackathons.</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="about" class="section alt-bg">
-    <h2>Built for Makers &amp; Engineering Students</h2>
-    <p class="about-text">
-      CircuitCraft started in Kolkata with one goal: making hands-on electronics accessible without overpriced import markups. Whether you are building an obstacle detector or your first smart home relay, our kits get you from breadboard to working prototype in an afternoon.
+  <section id="about" class="container">
+    <h2>About Me</h2>
+    <p>
+      I am a Computer Science and Engineering undergraduate at Aliah University with a strong interest in web development, C/Java programming, and low-cost hardware prototyping. I enjoy building practical software tools and sensor-based electronics systems from the ground up.
     </p>
   </section>
 
-  <footer id="contact" class="footer">
-    <p>Contact: hello@circuitcraft.in | Kolkata, India</p>
-    <div class="social-links">
-      <a href="#">GitHub</a>
-      <a href="#">LinkedIn</a>
-      <a href="#">Instagram</a>
+  <section id="skills" class="container">
+    <h2>Technical Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-pill">HTML5 &amp; CSS3</div>
+      <div class="skill-pill">JavaScript (ES6)</div>
+      <div class="skill-pill">C Programming &amp; GCC</div>
+      <div class="skill-pill">Data Structures &amp; Algorithms</div>
+      <div class="skill-pill">Java</div>
+      <div class="skill-pill">Linux / Ubuntu</div>
+      <div class="skill-pill">Arduino &amp; Sensor Circuits</div>
+      <div class="skill-pill">Git &amp; GitHub</div>
     </div>
-  </footer>
+  </section>
+
+  <section id="projects" class="container">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+      <article class="project-card">
+        <h3>Smart Blind Stick (Hard Code)</h3>
+        <p>A low-cost, microcontroller-free obstacle detection prototype built using ultrasonic/IR sensors, BC547 transistors, and audio-visual alerts.</p>
+        <a href="https://github.com/yourusername/OIBSIP" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+      </article>
+      <article class="project-card">
+        <h3>Interactive Temperature Converter</h3>
+        <p>A responsive web utility built with HTML5, CSS3, and Vanilla JavaScript supporting real-time validation and multi-unit conversion.</p>
+        <a href="https://github.com/yourusername/OIBSIP" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="contact" class="container contact-box">
+    <h2>Contact</h2>
+    <p><strong>Name:</strong> John Ali</p>
+    <p><strong>Email:</strong> john.ali.dev@example.com</p>
+    <div class="links">
+      <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </section>
 </body>
 </html>
