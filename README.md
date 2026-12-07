@@ -1,12 +1,14 @@
-# Personal Portfolio — Oasis Infobyte SIP (Level 1, Task 2)
+# Temperature Converter — Oasis Infobyte SIP (Level 1, Task 3)
 
 ## Objective
-Create a responsive personal portfolio showcasing skills, projects, and contact details.
+Build an interactive temperature converter supporting Celsius, Fahrenheit, and Kelvin with input and absolute-zero validation.
 
 ## Tech Stack
 - HTML5
-- CSS3 (CSS Grid, smooth scroll navigation, responsive layout)
+- CSS3
+- Vanilla JavaScript
 
 ## Features Implemented
-- Profile/hero section with name, role title, and avatar badge
-- About Me, Skills grid, Projects cards, and Contact section
+- Numeric input validation with error messages
+- Input unit selector (`°C`, `°F`, `K`) with simultaneous output display across all three units
+- Absolute zero lower-bound check (`-273.15 °C`)

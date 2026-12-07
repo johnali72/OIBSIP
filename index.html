@@ -3,71 +3,48 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>John Ali | Computer Science &amp; Engineering Portfolio</title>
+  <title>Temperature Converter</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header class="navbar">
-    <span class="brand">John Ali</span>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
+  <main class="converter-card">
+    <h1>Temperature Converter</h1>
+    <p class="subtitle">Convert between Celsius, Fahrenheit, and Kelvin</p>
 
-  <section class="hero">
-    <div class="avatar">JA</div>
-    <h1>John Ali</h1>
-    <p class="role">Computer Science &amp; Engineering Undergraduate | Web &amp; Embedded Systems Builder</p>
-  </section>
-
-  <section id="about" class="container">
-    <h2>About Me</h2>
-    <p>
-      I am a Computer Science and Engineering undergraduate at Aliah University with a strong interest in web development, C/Java programming, and low-cost hardware prototyping. I enjoy building practical software tools and sensor-based electronics systems from the ground up.
-    </p>
-  </section>
-
-  <section id="skills" class="container">
-    <h2>Technical Skills</h2>
-    <div class="skills-grid">
-      <div class="skill-pill">HTML5 &amp; CSS3</div>
-      <div class="skill-pill">JavaScript (ES6)</div>
-      <div class="skill-pill">C Programming &amp; GCC</div>
-      <div class="skill-pill">Data Structures &amp; Algorithms</div>
-      <div class="skill-pill">Java</div>
-      <div class="skill-pill">Linux / Ubuntu</div>
-      <div class="skill-pill">Arduino &amp; Sensor Circuits</div>
-      <div class="skill-pill">Git &amp; GitHub</div>
+    <div class="form-group">
+      <label for="tempInput">Enter Temperature Value</label>
+      <input type="text" id="tempInput" placeholder="e.g., 25" autocomplete="off" />
     </div>
-  </section>
 
-  <section id="projects" class="container">
-    <h2>Projects</h2>
-    <div class="projects-grid">
-      <article class="project-card">
-        <h3>Smart Blind Stick (Hard Code)</h3>
-        <p>A low-cost, microcontroller-free obstacle detection prototype built using ultrasonic/IR sensors, BC547 transistors, and audio-visual alerts.</p>
-        <a href="https://github.com/yourusername/OIBSIP" target="_blank" rel="noopener">View on GitHub &rarr;</a>
-      </article>
-      <article class="project-card">
-        <h3>Interactive Temperature Converter</h3>
-        <p>A responsive web utility built with HTML5, CSS3, and Vanilla JavaScript supporting real-time validation and multi-unit conversion.</p>
-        <a href="https://github.com/yourusername/OIBSIP" target="_blank" rel="noopener">View on GitHub &rarr;</a>
-      </article>
+    <div class="form-group">
+      <label for="unitSelect">Input Unit</label>
+      <select id="unitSelect">
+        <option value="C">Celsius (°C)</option>
+        <option value="F">Fahrenheit (°F)</option>
+        <option value="K">Kelvin (K)</option>
+      </select>
     </div>
-  </section>
 
-  <section id="contact" class="container contact-box">
-    <h2>Contact</h2>
-    <p><strong>Name:</strong> John Ali</p>
-    <p><strong>Email:</strong> john.ali.dev@example.com</p>
-    <div class="links">
-      <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
-      <a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+    <button id="convertBtn" type="button">Convert</button>
+
+    <p id="errorMsg" class="error" role="alert"></p>
+
+    <div id="resultBox" class="results hidden">
+      <div class="result-item">
+        <span>Celsius</span>
+        <strong id="resC">--</strong>
+      </div>
+      <div class="result-item">
+        <span>Fahrenheit</span>
+        <strong id="resF">--</strong>
+      </div>
+      <div class="result-item">
+        <span>Kelvin</span>
+        <strong id="resK">--</strong>
+      </div>
     </div>
-  </section>
+  </main>
+
+  <script src="script.js"></script>
 </body>
 </html>
